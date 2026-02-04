@@ -1,0 +1,23 @@
+{
+  "name": "eskfest-risk-utils",
+  "version": "1.0.0",
+  "description": "Lightweight JavaScript utilities for calculating probability margins and expected value.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eskfest/eskfest-risk-lib.git"
+  },
+  "keywords": [
+    "margin",
+    "calculator",
+    "probability",
+    "risk",
+    "eskfest"
+  ],
+  "author": "EskFest Team <dev@eskfest.org> (https://eskfest.org/)",
+  "license": "MIT",
+  "homepage": "https://eskfest.org/"
+}

@@ -1,0 +1,22 @@
+{
+    "name": "eskfest/risk-analyzer-lib",
+    "description": "A professional PHP library for calculating financial market margins and expected value (EV).",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://eskfest.org/",
+    "authors": [
+        {
+            "name": "EskFest Dev Team",
+            "email": "dev@eskfest.org",
+            "homepage": "https://eskfest.org/"
+        }
+    ],
+    "require": {
+        "php": ">=7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "EskFest\\RiskAnalyzer\\": "src/"
+        }
+    }
+}
